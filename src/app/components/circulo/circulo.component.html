@@ -1,0 +1,21 @@
+<ion-card style="padding: 12px;">
+  <h3>Círculo</h3>
+
+  <ion-text>
+    <p>El perímetro de un círculo es lalongitud de su borde</p>
+    <p>Fórmula: P = 2 × π × r (π = 3.1416)</p>
+  </ion-text>
+
+  <ion-img src="assets/img/circulo.png" style="max-width: 200px; margin: 10px auto;"></ion-img>
+
+  <form #formCirculo="ngForm">
+    <label for="radio">Radio (cm): </label>
+    <input id="radio" type="number" name="radio" [(ngModel)]="radio" />
+    <br /><br />
+    <ion-button (click)="calcularPerimetro()">Calcular perímetro</ion-button>
+  </form>
+
+  <ion-text *ngIf="perimetro !== null">
+    <p>El perímetro es {{ perimetro }} cm</p>
+  </ion-text>
+</ion-card>
